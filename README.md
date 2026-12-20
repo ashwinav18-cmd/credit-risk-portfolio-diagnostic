@@ -44,10 +44,7 @@ These are associations in the data, not proof of cause.
 
 ## Dashboard
 
-!\[Overview](dashboard/overview.png)
-!\[Segments](dashboard/segments.png)
-!\[Risk drivers](dashboard/risk\_drivers.png)
-!\[Where the money is](dashboard/where\_the\_money\_is.png)
+[View the full Power BI dashboard (PDF)](dashboard/Home%20credit%20dashboard.pdf)
 
 ## Recommendations
 
