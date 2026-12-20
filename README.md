@@ -44,7 +44,7 @@ These are associations in the data, not proof of cause.
 
 ## Dashboard
 
-[View the full Power BI dashboard (PDF)](dashboard/Home%20credit%20dashboard.pdf)
+[View the full Power BI dashboard (PDF)](Home%20credit%20dashboard.pdf)
 
 ## Recommendations
 
